@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-28T10:23:29.788Z",
+  "publicKeyId": "mqspeak-contact-v1",
+  "bilibiliName": "MQ欧不了一点",
+  "bilibiliUrl": "https://space.bilibili.com/262627686",
+  "wechatHint": "微信扫码联系",
+  "wechatQrUrl": "https://mqspeak.github.io/contact/wechat-qr.png",
+  "wechatQrSha256": "db7f15d1190b8f3d13bc9a22d1c41c9fce0e3cc29da1fb814e8dbb17a9347bd8",
+  "signature": "MEUCIAplB+HhlcqbYErqfSsvVDiBJ1wEf8kXUKx03Pae+s/6AiEAvGzUpa7T+UKRrS5DhbcCB8IVhlcOTpOekEGYgxIIfas="
+}
